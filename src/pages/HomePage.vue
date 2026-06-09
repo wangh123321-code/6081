@@ -19,12 +19,17 @@ const {
   errorMessage,
   effectiveDistance,
   canCalculate,
+  comparisonMode,
+  comparisonItems,
+  comparisonResults,
   setMode,
   setDistance,
   setCustomDistance,
   calculate,
   reset,
   copyResult,
+  toggleComparisonMode,
+  toggleComparisonItem,
 } = usePaceCalculator()
 </script>
 
@@ -94,7 +99,12 @@ const {
         :pace-result="paceResult"
         :finish-time-result="finishTimeResult"
         :distance="effectiveDistance"
+        :comparison-mode="comparisonMode"
+        :comparison-items="comparisonItems"
+        :comparison-results="comparisonResults"
         @copy="copyResult"
+        @toggle-comparison-mode="toggleComparisonMode"
+        @toggle-comparison-item="toggleComparisonItem"
       />
 
       <div class="text-center text-xs text-gray-400 mt-8 pb-6">
